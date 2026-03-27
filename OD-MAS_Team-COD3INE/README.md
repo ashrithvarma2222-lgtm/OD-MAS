@@ -1,10 +1,3 @@
-# Samsung EnnovateX 2025 AI Challenge Submission
-
-* **Problem Statement** - Privacy-Preserving On-Device Intelligence for Behavioral Biometrics
-* **Team name** - Team COD3INE  
-* **Team members (Names)** - Chanikya Gajjarapu, Vikranth EC, Nithya Reddy Lingala, Varsha EC
-* **Demo Video Link** - [CLICK HERE](https://youtu.be/ifKN0TCJBq4?si=2DAOxrbOUtvTtw6o)    https://youtu.be/ifKN0TCJBq4?si=2DAOxrbOUtvTtw6o
-
 ## Project Overview
 
 OD-MAS (On-Device Multi-Agent Security) is a revolutionary privacy-first Android application that implements behavioral biometrics for continuous device authentication. Our solution uses advanced multi-agent machine learning to analyze user behavior patterns in real-time, providing seamless security without compromising user privacy.
